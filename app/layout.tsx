@@ -40,10 +40,10 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${sans.variable} ${mono.variable} font-sans antialiased`}>
-        {children}
-      </body>
-    </html>
-  );
-}
+  <html lang="en">
+    <body className={`${sans.variable} ${mono.variable} font-sans antialiased`}>
+      {children}
+      <Analytics />
+    </body>
+  </html>
+);
