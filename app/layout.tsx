@@ -43,6 +43,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${sans.variable} ${mono.variable} font-sans antialiased`}>
         {children}
+        <Analytics/>
       </body>
     </html>
   );
