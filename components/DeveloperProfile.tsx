@@ -35,9 +35,14 @@ export default function DeveloperProfile({ toggle }: { toggle: ReactNode }) {
         {/* About / hero */}
         <section
           id="about"
-          className="mx-auto grid max-w-6xl scroll-mt-24 items-center gap-10 px-4 pb-20 pt-32 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:pt-40"
+          className="mx-auto grid max-w-6xl scroll-mt-24 items-center gap-8 px-4 pb-20 pt-24 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10 lg:pt-40"
         >
-          <motion.div variants={heroParent} initial="hidden" animate="show">
+          <motion.div
+            variants={heroParent}
+            initial="hidden"
+            animate="show"
+            className="order-2 lg:order-1"
+          >
             <motion.p
               variants={heroChild}
               className="font-mono text-xs font-semibold uppercase tracking-[0.32em] text-aqua"
@@ -83,7 +88,7 @@ export default function DeveloperProfile({ toggle }: { toggle: ReactNode }) {
             initial={{ opacity: 0, y: 40, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="relative mx-auto w-full max-w-md"
+            className="relative order-1 mx-auto w-full max-w-[280px] sm:max-w-sm lg:order-2 lg:max-w-md"
           >
             <Image
               src="/images/portrait.png"
